@@ -65,7 +65,7 @@ Copy code
 3️⃣ The simulation runs ~25 seconds by default  
 4️⃣ Stop anytime with the **Stop (■)** button  
 
----
+------
 
 ## 🧾 Sample Log Output
 
