@@ -44,7 +44,7 @@ It’s a self-contained, observable simulation of **real cloud scaling logic**.
 yaml
 Copy code
 
----
+----
 
 ## 🧰 Tech Stack
 
