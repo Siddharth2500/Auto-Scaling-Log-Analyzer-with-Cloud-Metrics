@@ -18,7 +18,7 @@ Every few seconds:
 
 It’s a self-contained, observable simulation of **real cloud scaling logic**.
 
----
+-----
 
 ## 🧱 Architecture
 
