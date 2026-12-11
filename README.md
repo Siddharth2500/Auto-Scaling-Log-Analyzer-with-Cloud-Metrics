@@ -56,7 +56,7 @@ Copy code
 | Storage | Local JSON + log file |
 | Visualization | Console log output |
 
----
+----
 
 ## 🧪 Run in Colab
 
